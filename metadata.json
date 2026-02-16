@@ -1,0 +1,8 @@
+{
+  "name": "Copy 01 of 0229 app",
+  "description": "A high-security SaaS cloud vault with integrated Gemini AI for intelligent document analysis and administrative control.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
